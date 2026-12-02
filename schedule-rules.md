@@ -13,3 +13,8 @@ Both weekly tasks must read this file every run and follow it. Bruno's rules; up
 
 ## Plan limits
 - Publora Starter: 15 posts/month. Count posts already published or scheduled this month (account_context) before planning; if the next batch would exceed 15, drop the lowest-value slot and tell Bruno.
+
+## Design
+- Always draw the top-left logo with tools/brand.py `logo(draw, x, y, scale, bg=<slide background color>)`. Never hand-draw it.
+- It picks colors from the background so the icon never blends in: cream/white slides = orange document with white lines + dark wordmark; ORANGE slides = inverted (white document with orange lines + white wordmark); dark slides = orange document + white wordmark. (Bruno's rule, Dec 2026: the orange icon disappeared on an orange slide.)
+- Same principle for any other element: never put an orange shape on an orange background or a dark shape on a dark background. Check contrast on every slide before sending.
