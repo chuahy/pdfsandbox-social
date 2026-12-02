@@ -1,0 +1,57 @@
+# PDFSandbox Instagram – tool coverage log
+
+Updated by the weekly Instagram task. One line per tool: last post date + format, or blank if never featured.
+Rule: ~2 of every 3 posts feature high-demand tools (per OpenSEO/GSC/GA4); ~1 of 3 features a tool never/least recently covered (single tool or a "5 tools you didn't know" roundup).
+
+| Tool | URL | Last featured | Format |
+|---|---|---|---|
+| Redact PDF | /redact-pdf | 2026-12-02 | Carousel |
+| Compress PDF | /compress | 2026-12-04 | Reel |
+| Image Grid to PDF | /image-grid-to-pdf | 2026-12-01 | Reel |
+| Sign PDF | /sign | 2026-12-07 | Mention (A/B/C/D post) |
+| Batch Rename PDF | /batch-rename-pdf | 2026-12-07 | Mention (A/B/C/D post) |
+| PDF to JPG / PNG | /pdf-to-jpg, /pdf-to-png | 2026-12-07 | Mention (A/B/C/D post) |
+| OCR PDF | /ocr-pdf | 2026-12-07 | Mention (A/B/C/D post) |
+| PDF to Word | /pdf-to-word | 2026-12-07 | Mention (A/B/C/D post) |
+| Add Page Numbers | /add-page-numbers | | |
+| Add Watermark | /add-watermark | | |
+| Bates Numbering | /bates-numbering | | |
+| Booklet PDF | /booklet-pdf | | |
+| Crop PDF | /crop-pdf | | |
+| Delete Pages | /delete-pages | | |
+| Edit PDF | /edit | | |
+| EPUB to PDF | /epub-to-pdf | | |
+| Excel to PDF | /excel-to-pdf | | |
+| Extract Pages | /extract-pages | | |
+| Flatten PDF | /flatten-pdf | | |
+| Grayscale PDF | /grayscale-pdf | | |
+| Header & Footer | /header-footer-pdf | | |
+| HTML to PDF | /html-to-pdf | | |
+| Image to PDF | /image-to-pdf | | |
+| Invert PDF | /invert-pdf | | |
+| Invoice Generator | /invoice-generator | | |
+| Markdown to PDF | /md-to-pdf | | |
+| Merge PDF | /merge | | |
+| MOBI to PDF | /mobi-to-pdf | | |
+| N-up PDF | /n-up-pdf | | |
+| PDF Form Filler | /pdf-form-filler | | |
+| PDF Metadata Editor | /pdf-metadata-editor | | |
+| PDF Spreads | /pdf-spreads | | |
+| PDF Standard (PDF/A) | /pdf-standard | | |
+| PDF to EPUB | /pdf-to-epub | | |
+| PDF to Excel | /pdf-to-excel | | |
+| PDF to Markdown | /pdf-to-markdown | | |
+| PDF to Text | /pdf-to-text | | |
+| PDF Translator | /pdf-translator | | |
+| PPT to PDF | /ppt-to-pdf | | |
+| Protect PDF | /protect-pdf | | |
+| Remove Watermark | /remove-watermark | | |
+| Reorder Pages | /reorder-pages | | |
+| Repair PDF | /repair-pdf | | |
+| Rotate PDF | /rotate-pdf | | |
+| Scan PDF | /scan-pdf | | |
+| Camera / Scan to PDF | /scan-to-pdf | | |
+| Split PDF | /split | | |
+| Unlock PDF | /unlock-pdf | | |
+| PDF Viewer | /view | | |
+| Word to PDF | /word-to-pdf | | |
