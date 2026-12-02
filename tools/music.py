@@ -1,12 +1,27 @@
-"""Original background loop generator (royalty-free, fully owned). Usage: python3 music.py out.wav seconds [transition_times...]"""
+"""Original background loop generator (royalty-free, fully owned).
+Usage: python3 music.py out.wav seconds [transition_times...] [--preset sunny|breeze|bounce|warm|focus]"""
 import sys, numpy as np
 from scipy.signal import butter, sosfilt
 from scipy.io import wavfile
 
 SR = 44100
-out, dur = sys.argv[1], float(sys.argv[2])
-trans = [float(x) for x in sys.argv[3:]]
-BPM = 104; beat = 60 / BPM; bar = 4 * beat
+# Presets: same instrumentation/vibe, different key, tempo, chord order and arpeggio.
+C_, G_, AM, F_ = [48, 55, 59, 62, 64], [43, 50, 57, 59, 62], [45, 52, 55, 59, 64], [41, 48, 55, 57, 64]
+PRESETS = {
+    "sunny":  dict(bpm=104, key=0,  prog=[C_, G_, AM, F_], pat=[2, 3, 4, 3, 1, 3, 4, 2], seed=3),
+    "breeze": dict(bpm=98,  key=2,  prog=[AM, F_, C_, G_], pat=[1, 2, 3, 4, 3, 2, 4, 3], seed=5),
+    "bounce": dict(bpm=112, key=-3, prog=[C_, AM, F_, G_], pat=[4, 2, 3, 2, 4, 2, 3, 1], seed=8),
+    "warm":   dict(bpm=100, key=3,  prog=[F_, C_, G_, AM], pat=[2, 4, 3, 4, 1, 4, 3, 2], seed=11),
+    "focus":  dict(bpm=96,  key=-2, prog=[AM, G_, F_, G_], pat=[1, 3, 2, 4, 1, 3, 2, 4], seed=13),
+}
+args = sys.argv[1:]
+preset = "sunny"
+if "--preset" in args:
+    i = args.index("--preset"); preset = args[i + 1]; del args[i:i + 2]
+P = PRESETS[preset]
+out, dur = args[0], float(args[1])
+trans = [float(x) for x in args[2:]]
+BPM = P["bpm"]; beat = 60 / BPM; bar = 4 * beat
 N = int(SR * dur); t = np.arange(N) / SR
 mix = np.zeros((N, 2))
 
@@ -26,7 +41,7 @@ def env(n, a, d):
     return e
 
 # I - V - vi - IV in C (warm voicings, with 7ths/9ths)
-prog = [[48, 55, 59, 62, 64], [43, 50, 57, 59, 62], [45, 52, 55, 59, 64], [41, 48, 55, 57, 64]]
+prog = [[m + P["key"] for m in c] for c in P["prog"]]
 nb = int(np.ceil(dur / bar)) + 1
 for b in range(nb):
     ch = prog[b % 4]; st = b * bar; n = int(bar * SR) + int(0.3 * SR); tt = np.arange(n) / SR
@@ -45,14 +60,14 @@ for b in range(nb):
         bs = np.tanh(1.6 * np.sin(2 * np.pi * f * bt)) * env(bn, 0.005, 0.5)
         add(lp(bs, 600), st + off, 0.42)
     # pluck arpeggio, 8th notes
-    pat = [2, 3, 4, 3, 1, 3, 4, 2]
+    pat = P["pat"]
     for k, p in enumerate(pat):
         pn = int(0.4 * SR); pt = np.arange(pn) / SR; f = midi(ch[p] + 12)
         tri = 2 * np.abs(2 * ((pt * f) % 1) - 1) - 1
         add(lp(tri, 3500) * env(pn, 0.003, 0.12), st + k * beat / 2, 0.11, pan=0.35 if k % 2 else -0.35)
 
 # drums
-rng = np.random.default_rng(3)
+rng = np.random.default_rng(P["seed"])
 def kick():
     n = int(0.35 * SR); tt = np.arange(n) / SR
     f = 50 + 90 * np.exp(-tt * 28); ph = 2 * np.pi * np.cumsum(f) / SR

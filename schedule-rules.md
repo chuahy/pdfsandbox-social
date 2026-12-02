@@ -1,0 +1,15 @@
+# Standing rules for the weekly Instagram tasks
+
+Both weekly tasks must read this file every run and follow it. Bruno's rules; update this file (not the task prompts) when they change.
+
+## Dates to skip (no post that day)
+- 2026-12-25 (Christmas Day). Skip it every year: never plan or schedule a post on Dec 25.
+
+## Music
+- Every Reel gets an original track from tools/music.py. Never use copyrighted music.
+- Presets (same vibe Bruno liked, different key/tempo/chords): sunny (104 BPM, the original), breeze (98), bounce (112), warm (100), focus (96).
+- Rotate presets so consecutive Reels don't use the same one; note the preset used in coverage.md's Format column (e.g. "Reel (music: breeze)").
+- Usage: python3 tools/music.py out.wav <seconds> <scene_change_times...> --preset <name>
+
+## Plan limits
+- Publora Starter: 15 posts/month. Count posts already published or scheduled this month (account_context) before planning; if the next batch would exceed 15, drop the lowest-value slot and tell Bruno.
