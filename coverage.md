@@ -16,7 +16,7 @@ Rule: ~2 of every 3 posts feature high-demand tools (per OpenSEO/GSC/GA4); ~1 of
 | Add Page Numbers | /add-page-numbers | | |
 | Add Watermark | /add-watermark | | |
 | Bates Numbering | /bates-numbering | | |
-| Booklet PDF | /booklet-pdf | | |
+| Booklet PDF | /booklet-pdf | 2026-12-14 | Mention (5-tools roundup) |
 | Crop PDF | /crop-pdf | | |
 | Delete Pages | /delete-pages | | |
 | Edit PDF | /edit | | |
@@ -24,19 +24,19 @@ Rule: ~2 of every 3 posts feature high-demand tools (per OpenSEO/GSC/GA4); ~1 of
 | Excel to PDF | /excel-to-pdf | | |
 | Extract Pages | /extract-pages | | |
 | Flatten PDF | /flatten-pdf | | |
-| Grayscale PDF | /grayscale-pdf | | |
+| Grayscale PDF | /grayscale-pdf | 2026-12-14 | Mention (5-tools roundup) |
 | Header & Footer | /header-footer-pdf | | |
 | HTML to PDF | /html-to-pdf | | |
 | Image to PDF | /image-to-pdf | | |
-| Invert PDF | /invert-pdf | | |
-| Invoice Generator | /invoice-generator | | |
+| Invert PDF | /invert-pdf | 2026-12-14 | Mention (5-tools roundup) |
+| Invoice Generator | /invoice-generator | 2026-12-09 | Carousel |
 | Markdown to PDF | /md-to-pdf | | |
-| Merge PDF | /merge | | |
+| Merge PDF | /merge | 2026-12-11 | Reel (music: breeze) |
 | MOBI to PDF | /mobi-to-pdf | | |
-| N-up PDF | /n-up-pdf | | |
+| N-up PDF | /n-up-pdf | 2026-12-14 | Mention (5-tools roundup) |
 | PDF Form Filler | /pdf-form-filler | | |
 | PDF Metadata Editor | /pdf-metadata-editor | | |
-| PDF Spreads | /pdf-spreads | | |
+| PDF Spreads | /pdf-spreads | 2026-12-14 | Mention (5-tools roundup) |
 | PDF Standard (PDF/A) | /pdf-standard | | |
 | PDF to EPUB | /pdf-to-epub | | |
 | PDF to Excel | /pdf-to-excel | | |
