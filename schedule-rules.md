@@ -18,3 +18,8 @@ Both weekly tasks must read this file every run and follow it. Bruno's rules; up
 - Always draw the top-left logo with tools/brand.py `logo(draw, x, y, scale, bg=<slide background color>)`. Never hand-draw it.
 - It picks colors from the background so the icon never blends in: cream/white slides = orange document with white lines + dark wordmark; ORANGE slides = inverted (white document with orange lines + white wordmark); dark slides = orange document + white wordmark. (Bruno's rule, Dec 2026: the orange icon disappeared on an orange slide.)
 - Same principle for any other element: never put an orange shape on an orange background or a dark shape on a dark background. Check contrast on every slide before sending.
+
+## Quality checks before sending drafts (tools/ig-checks)
+- For every caption: run `python3 -I tools/ig-checks/caption.py caption.txt --keywords "<tool keyword>"` and `python3 -I tools/ig-checks/humanize.py caption.txt --report` then `detect.py`. Fix any FAIL; fix invisible characters/em dashes automatically. Include a one-line result per post in the approval message (e.g. "caption: READY, human score 72").
+- For every Reel and carousel cover: write 3 hook options, rank them with hookscore.py, and time the Reel script with beats.py (--target = Reel length).
+- These scores are hints, not gates: they over-reward numbers and miss some asks. Bruno decides.
