@@ -5,7 +5,7 @@ Rule: ~2 of every 3 posts feature high-demand tools (per OpenSEO/GSC/GA4); ~1 of
 
 | Tool | URL | Last featured | Format |
 |---|---|---|---|
-| Redact PDF | /redact-pdf | 2026-12-02 | Carousel |
+| Redact PDF | /redact-pdf | 2026-12-02 | Carousel (also named as the alternative in the 2026-12-21 Crop post) |
 | Compress PDF | /compress | 2026-12-04 | Reel |
 | Image Grid to PDF | /image-grid-to-pdf | 2026-12-01 | Reel |
 | Sign PDF | /sign | 2026-12-07 | Mention (A/B/C/D post) |
@@ -17,7 +17,7 @@ Rule: ~2 of every 3 posts feature high-demand tools (per OpenSEO/GSC/GA4); ~1 of
 | Add Watermark | /add-watermark | | |
 | Bates Numbering | /bates-numbering | | |
 | Booklet PDF | /booklet-pdf | 2026-12-14 | Mention (5-tools roundup) |
-| Crop PDF | /crop-pdf | | |
+| Crop PDF | /crop-pdf | 2026-12-21 | Single image, comment post (true/false), drafted |
 | Delete Pages | /delete-pages | | |
 | Edit PDF | /edit | | |
 | EPUB to PDF | /epub-to-pdf | | |
@@ -27,7 +27,7 @@ Rule: ~2 of every 3 posts feature high-demand tools (per OpenSEO/GSC/GA4); ~1 of
 | Grayscale PDF | /grayscale-pdf | 2026-12-14 | Mention (5-tools roundup) |
 | Header & Footer | /header-footer-pdf | | |
 | HTML to PDF | /html-to-pdf | | |
-| Image to PDF | /image-to-pdf | | |
+| Image to PDF | /image-to-pdf | 2026-12-16 | Carousel (6 slides), drafted |
 | Invert PDF | /invert-pdf | 2026-12-14 | Mention (5-tools roundup) |
 | Invoice Generator | /invoice-generator | 2026-12-09 | Carousel |
 | Markdown to PDF | /md-to-pdf | | |
@@ -53,5 +53,5 @@ Rule: ~2 of every 3 posts feature high-demand tools (per OpenSEO/GSC/GA4); ~1 of
 | Camera / Scan to PDF | /scan-to-pdf | | |
 | Split PDF | /split | | |
 | Unlock PDF | /unlock-pdf | | |
-| PDF Viewer | /view | | |
+| PDF Viewer | /view | 2026-12-18 | Reel (music: bounce), drafted |
 | Word to PDF | /word-to-pdf | | |
