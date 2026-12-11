@@ -53,5 +53,5 @@ Rule: ~2 of every 3 posts feature high-demand tools (per OpenSEO/GSC/GA4); ~1 of
 | Camera / Scan to PDF | /scan-to-pdf | | |
 | Split PDF | /split | | |
 | Unlock PDF | /unlock-pdf | | |
-| PDF Viewer | /view | 2026-12-18 | Reel (music: bounce), drafted |
+| PDF Viewer | /view | 2026-12-18 | Reel (music: bounce), approved; video+caption replaced Dec 10 with new-UI version (v2) |
 | Word to PDF | /word-to-pdf | | |
