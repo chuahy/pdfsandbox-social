@@ -26,8 +26,8 @@ Rule: ~2 of every 3 posts feature high-demand tools (per OpenSEO/GSC/GA4); ~1 of
 | Flatten PDF | /flatten-pdf | | |
 | Grayscale PDF | /grayscale-pdf | 2026-12-14 | Mention (5-tools roundup) |
 | Header & Footer | /header-footer-pdf | | |
-| HTML to PDF | /html-to-pdf | | |
-| Image to PDF | /image-to-pdf | 2026-12-16 | Carousel (6 slides), drafted |
+| HTML to PDF | /html-to-pdf | | Retest first: page promises URL/file input and page size, not in the UI on 2026-12-16 |
+| Image to PDF | /image-to-pdf | 2026-12-16 | Carousel (6 slides), published |
 | Invert PDF | /invert-pdf | 2026-12-14 | Mention (5-tools roundup) |
 | Invoice Generator | /invoice-generator | 2026-12-09 | Carousel |
 | Markdown to PDF | /md-to-pdf | | |
@@ -35,14 +35,14 @@ Rule: ~2 of every 3 posts feature high-demand tools (per OpenSEO/GSC/GA4); ~1 of
 | MOBI to PDF | /mobi-to-pdf | | |
 | N-up PDF | /n-up-pdf | 2026-12-14 | Mention (5-tools roundup) |
 | PDF Form Filler | /pdf-form-filler | | |
-| PDF Metadata Editor | /pdf-metadata-editor | | |
+| PDF Metadata Editor | /pdf-metadata-editor | 2026-12-30 | Single image, comment post (hidden resume title), drafted (also a tip in the 2026-12-28 EPUB carousel) |
 | PDF Spreads | /pdf-spreads | 2026-12-14 | Mention (5-tools roundup) |
 | PDF Standard (PDF/A) | /pdf-standard | | |
-| PDF to EPUB | /pdf-to-epub | | |
+| PDF to EPUB | /pdf-to-epub | 2026-12-28 | Carousel (7 slides), drafted |
 | PDF to Excel | /pdf-to-excel | | |
 | PDF to Markdown | /pdf-to-markdown | | |
 | PDF to Text | /pdf-to-text | | |
-| PDF Translator | /pdf-translator | | |
+| PDF Translator | /pdf-translator | | Do not feature yet: returned untranslated text in 3/3 tests on 2026-12-16 |
 | PPT to PDF | /ppt-to-pdf | | |
 | Protect PDF | /protect-pdf | | |
 | Remove Watermark | /remove-watermark | | |
@@ -50,7 +50,7 @@ Rule: ~2 of every 3 posts feature high-demand tools (per OpenSEO/GSC/GA4); ~1 of
 | Repair PDF | /repair-pdf | | |
 | Rotate PDF | /rotate-pdf | | |
 | Scan PDF | /scan-pdf | | |
-| Camera / Scan to PDF | /scan-to-pdf | | |
+| Camera / Scan to PDF | /scan-to-pdf | 2026-12-23 | Reel (music: warm), drafted |
 | Split PDF | /split | | |
 | Unlock PDF | /unlock-pdf | | |
 | PDF Viewer | /view | 2026-12-18 | Reel (music: bounce), approved; video+caption replaced Dec 10 with new-UI version (v2) |
