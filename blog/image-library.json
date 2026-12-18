@@ -1,5 +1,5 @@
 {
- "note": "Unused Midjourney photos (made Dec 18, 2026) kept for future blog covers. Files live on pdfsandbox.com/media/blog/library/ at preview size (1024x573). To use one as a cover: upscale it with the AceData Midjourney tool midjourney_transform(image_id=mj_image_id, action=action), import the upscaled image into /media/blog/covers/, then set status to 'used' and used_for to the article slug here and commit.",
+ "note": "Unused Midjourney photos (made Dec 18, 2026) kept for future blog covers. Files live on pdfsandbox.com/media/blog/library/ at preview size (1024x573). To use one as a cover: upscale it with the AceData Midjourney tool midjourney_transform(image_id=mj_image_id, action=action), import the upscaled image into /media/blog/covers/, then set status to 'used' and used_for to the article slug here and commit. cover_scenes records the scene type and setting of each cover so new covers vary (see the blog task's scene list).",
  "used_covers": {
   "print-pdf-as-booklet": "https://pdfsandbox.com/media/blog/covers/print-pdf-as-booklet-mj1.jpg",
   "how-to-fill-out-a-pdf-form": "https://pdfsandbox.com/media/blog/covers/how-to-fill-out-a-pdf-form-mj1.jpg",
@@ -199,5 +199,11 @@
     "action": "upscale4"
    }
   }
- ]
+ ],
+ "cover_scenes": {
+  "print-pdf-as-booklet": "D person-face, woman, home office by a window, reading printed pages",
+  "how-to-fill-out-a-pdf-form": "D person-face, man 40s, kitchen table, writing on a printed form",
+  "change-pdf-background-color": "D person-face, designer, bright studio, color swatches",
+  "pdf-dark-mode": "D person-face, man 50s, living room at night, lamp light"
+ }
 }
