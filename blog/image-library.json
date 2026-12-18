@@ -1,0 +1,203 @@
+{
+ "note": "Unused Midjourney photos (made Dec 18, 2026) kept for future blog covers. Files live on pdfsandbox.com/media/blog/library/ at preview size (1024x573). To use one as a cover: upscale it with the AceData Midjourney tool midjourney_transform(image_id=mj_image_id, action=action), import the upscaled image into /media/blog/covers/, then set status to 'used' and used_for to the article slug here and commit.",
+ "used_covers": {
+  "print-pdf-as-booklet": "https://pdfsandbox.com/media/blog/covers/print-pdf-as-booklet-mj1.jpg",
+  "how-to-fill-out-a-pdf-form": "https://pdfsandbox.com/media/blog/covers/how-to-fill-out-a-pdf-form-mj1.jpg",
+  "change-pdf-background-color": "https://pdfsandbox.com/media/blog/covers/change-pdf-background-color-mj1.jpg",
+  "pdf-dark-mode": "https://pdfsandbox.com/media/blog/covers/pdf-dark-mode-mj1.jpg"
+ },
+ "items": [
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/booklet-noface-1.jpg",
+   "size": "1024x573",
+   "description": "person folding printed pages into a booklet at a wooden desk, laptop, face not visible (only chin)",
+   "topics": "printing, booklets, paper documents, home office",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583489779918438400",
+    "action": "upscale1"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/booklet-noface-2.jpg",
+   "size": "1024x573",
+   "description": "person folding printed pages into a booklet at a wooden desk, laptop, face not visible (only chin)",
+   "topics": "printing, booklets, paper documents, home office",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583489779918438400",
+    "action": "upscale2"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/booklet-noface-3.jpg",
+   "size": "1024x573",
+   "description": "person folding printed pages into a booklet at a wooden desk, laptop, face not visible (only chin)",
+   "topics": "printing, booklets, paper documents, home office",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583489779918438400",
+    "action": "upscale3"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/booklet-noface-4.jpg",
+   "size": "1024x573",
+   "description": "person folding printed pages into a booklet at a wooden desk, laptop, face not visible (only chin)",
+   "topics": "printing, booklets, paper documents, home office",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583489779918438400",
+    "action": "upscale4"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/booklet-face-1.jpg",
+   "size": "1024x573",
+   "description": "smiling woman with curly hair and glasses, beige sweater, reading printed pages at a desk, laptop; head close to top edge",
+   "topics": "printing, paper documents, reading, home office",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583490904159682560",
+    "action": "upscale1"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/booklet-face-2.jpg",
+   "size": "1024x573",
+   "description": "woman with wavy hair, beige sweater, reading printed pages by a window, laptop and mug",
+   "topics": "printing, paper documents, reading, home office",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583490904159682560",
+    "action": "upscale2"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/booklet-face-3.jpg",
+   "size": "1024x573",
+   "description": "laughing woman with curly hair, beige sweater, holding printed pages, orange wall, laptop; head close to top edge",
+   "topics": "printing, paper documents, reading, home office",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583490904159682560",
+    "action": "upscale3"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/form-1.jpg",
+   "size": "1024x573",
+   "description": "man in his 40s with glasses, denim shirt, writing on a printed form, laptop, plants; head close to top edge",
+   "topics": "forms, filling out, signing, paperwork, taxes, applications",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583496105050505216",
+    "action": "upscale1"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/form-2.jpg",
+   "size": "1024x573",
+   "description": "man in his 40s with beard, denim shirt, writing next to his laptop in a kitchen, morning light",
+   "topics": "forms, filling out, signing, paperwork, taxes, applications",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583496105050505216",
+    "action": "upscale2"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/form-4.jpg",
+   "size": "1024x573",
+   "description": "man in his 40s, denim shirt, writing on a form next to a laptop, orange wall, plants",
+   "topics": "forms, filling out, signing, paperwork, taxes, applications",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583496105050505216",
+    "action": "upscale4"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/color-1.jpg",
+   "size": "1024x573",
+   "description": "smiling designer in a beige shirt in a bright studio, laptop with a peach page, color swatches; posed, looks at camera",
+   "topics": "design, colors, editing, creative work, studio",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583496109693599744",
+    "action": "upscale1"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/color-2.jpg",
+   "size": "1024x573",
+   "description": "smiling designer with glasses in a black top, color swatches, laptop with a peach page; posed, looks at camera",
+   "topics": "design, colors, editing, creative work, studio",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583496109693599744",
+    "action": "upscale2"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/color-3.jpg",
+   "size": "1024x573",
+   "description": "smiling designer in a green shirt, arms crossed, laptop with a peach page, swatches; posed, looks at camera",
+   "topics": "design, colors, editing, creative work, studio",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583496109693599744",
+    "action": "upscale3"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/dark-1.jpg",
+   "size": "1024x573",
+   "description": "man in his 50s with glasses on a sofa at night, laptop, table lamp; dark, warm",
+   "topics": "reading at night, dark mode, eye strain, evening work",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583496160671170560",
+    "action": "upscale1"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/dark-2.jpg",
+   "size": "1024x573",
+   "description": "man in his 50s with glasses reading a printed page at night beside a laptop, lamp, mug; dark, warm",
+   "topics": "reading at night, dark mode, eye strain, evening work",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583496160671170560",
+    "action": "upscale2"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/dark-4.jpg",
+   "size": "1024x573",
+   "description": "man in his 50s with glasses holding printed papers at night, laptop, lamp; dark, warm",
+   "topics": "reading at night, dark mode, eye strain, evening work",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583496160671170560",
+    "action": "upscale4"
+   }
+  }
+ ]
+}
