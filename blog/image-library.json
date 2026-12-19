@@ -4,7 +4,8 @@
   "print-pdf-as-booklet": "https://pdfsandbox.com/media/blog/covers/print-pdf-as-booklet-mj1.jpg",
   "how-to-fill-out-a-pdf-form": "https://pdfsandbox.com/media/blog/covers/how-to-fill-out-a-pdf-form-mj1.jpg",
   "change-pdf-background-color": "https://pdfsandbox.com/media/blog/covers/change-pdf-background-color-mj1.jpg",
-  "pdf-dark-mode": "https://pdfsandbox.com/media/blog/covers/pdf-dark-mode-mj1.jpg"
+  "pdf-dark-mode": "https://pdfsandbox.com/media/blog/covers/pdf-dark-mode-mj1.jpg",
+  "how-to-crop-a-pdf": "https://pdfsandbox.com/media/blog/covers/how-to-crop-a-pdf-mj1.jpg"
  },
  "items": [
   {
@@ -198,12 +199,49 @@
     "mj_image_id": "1583496160671170560",
     "action": "upscale4"
    }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/crop-desk-option-2.jpg",
+   "size": "1024x573",
+   "description": "B workspace, no people: desk by a window, monitor at right showing a page inside an orange crop frame, paper trimmer, ruler, notebook, mustard mug, plants",
+   "topics": "cropping, trimming margins, page layout, editing PDFs, home office",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583944516799299584",
+    "action": "upscale2"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/crop-desk-option-3.jpg",
+   "size": "1024x573",
+   "description": "B workspace, no people: desk by a large window, monitor left of center showing a page with an orange crop frame, paper trimmer, ruler, cut paper strips, mustard mug",
+   "topics": "cropping, trimming margins, page layout, editing PDFs, home office",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583944516799299584",
+    "action": "upscale3"
+   }
+  },
+  {
+   "url": "https://pdfsandbox.com/media/blog/library/crop-desk-option-4.jpg",
+   "size": "1024x573",
+   "description": "B workspace, no people: bright wall and window, monitor right of center showing a page with an orange crop frame, ruler, notebook, mustard mug (subject off-center)",
+   "topics": "cropping, trimming margins, page layout, editing PDFs, home office",
+   "status": "unused",
+   "used_for": null,
+   "upscale": {
+    "mj_image_id": "1583944516799299584",
+    "action": "upscale4"
+   }
   }
  ],
  "cover_scenes": {
   "print-pdf-as-booklet": "D person-face, woman, home office by a window, reading printed pages",
   "how-to-fill-out-a-pdf-form": "D person-face, man 40s, kitchen table, writing on a printed form",
   "change-pdf-background-color": "D person-face, designer, bright studio, color swatches",
-  "pdf-dark-mode": "D person-face, man 50s, living room at night, lamp light"
+  "pdf-dark-mode": "D person-face, man 50s, living room at night, lamp light",
+  "how-to-crop-a-pdf": "B workspace, no people, desk by a window, monitor showing a page in an orange crop frame, paper trimmer and ruler"
  }
 }
