@@ -7,7 +7,7 @@ Rule: ~2 of every 3 posts feature high-demand tools (per OpenSEO/GSC/GA4); ~1 of
 |---|---|---|---|
 | Redact PDF | /redact-pdf | 2026-12-02 | Carousel (also named as the alternative in the 2026-12-21 Crop post) |
 | Compress PDF | /compress | 2026-12-04 | Reel |
-| Image Grid to PDF | /image-grid-to-pdf | 2026-12-01 | Reel |
+| Image Grid to PDF | /image-grid-to-pdf | 2027-01-01 | Reel (music: sunny), "2026 in 12 photos", drafted (backup run) |
 | Sign PDF | /sign | 2026-12-07 | Mention (A/B/C/D post) |
 | Batch Rename PDF | /batch-rename-pdf | 2026-12-07 | Mention (A/B/C/D post) |
 | PDF to JPG / PNG | /pdf-to-jpg, /pdf-to-png | 2026-12-07 | Mention (A/B/C/D post) |
@@ -24,7 +24,7 @@ Rule: ~2 of every 3 posts feature high-demand tools (per OpenSEO/GSC/GA4); ~1 of
 | Excel to PDF | /excel-to-pdf | | |
 | Extract Pages | /extract-pages | | |
 | Flatten PDF | /flatten-pdf | | |
-| Grayscale PDF | /grayscale-pdf | 2026-12-14 | Mention (5-tools roundup) |
+| Grayscale PDF | /grayscale-pdf | 2027-01-04 | Carousel (6 slides, from blog how-to-make-a-pdf-black-and-white), drafted (backup run) |
 | Header & Footer | /header-footer-pdf | | |
 | HTML to PDF | /html-to-pdf | | Retest first: page promises URL/file input and page size, not in the UI on 2026-12-16 |
 | Image to PDF | /image-to-pdf | 2026-12-16 | Carousel (6 slides), published |
@@ -36,7 +36,7 @@ Rule: ~2 of every 3 posts feature high-demand tools (per OpenSEO/GSC/GA4); ~1 of
 | N-up PDF | /n-up-pdf | 2026-12-14 | Mention (5-tools roundup) |
 | PDF Form Filler | /pdf-form-filler | | |
 | PDF Metadata Editor | /pdf-metadata-editor | 2026-12-30 | Single image, comment post (hidden resume title), drafted (also a tip in the 2026-12-28 EPUB carousel) |
-| PDF Spreads | /pdf-spreads | 2026-12-14 | Mention (5-tools roundup) |
+| PDF Spreads | /pdf-spreads | 2027-01-06 | Single image, comment post (which page faces page 2? A/B), drafted (backup run) |
 | PDF Standard (PDF/A) | /pdf-standard | | |
 | PDF to EPUB | /pdf-to-epub | 2026-12-28 | Carousel (7 slides), drafted |
 | PDF to Excel | /pdf-to-excel | | |
@@ -55,3 +55,9 @@ Rule: ~2 of every 3 posts feature high-demand tools (per OpenSEO/GSC/GA4); ~1 of
 | Unlock PDF | /unlock-pdf | | |
 | PDF Viewer | /view | 2026-12-18 | Reel (music: bounce), approved; video+caption replaced Dec 10 with new-UI version (v2) |
 | Word to PDF | /word-to-pdf | | |
+
+## Blog articles featured
+
+| Article slug | Planned date | Post |
+|---|---|---|
+| how-to-make-a-pdf-black-and-white | 2027-01-04 | Grayscale PDF carousel |
